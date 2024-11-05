@@ -1,0 +1,24 @@
+{
+    "tests": [
+      {
+        "name": "The program runs successfully",
+        "setup": "pip install -r requirements.txt",
+        "run": "pytest test_app.py::TestApp::test_gpio_input_high",
+        "input": "",
+        "output": "",
+        "comparison": "exact",
+        "timeout": 5,
+        "points": 10
+      },
+      {
+        "name": "The code was submitted to GitHub",
+        "setup": "pip install -r requirements.txt",
+        "run": "echo \"Code submitted to GitHub\"",
+        "input": "",
+        "output": "",
+        "comparison": "exact",
+        "timeout": 10,
+        "points": 5
+      }
+    ]
+  }
