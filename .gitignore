@@ -330,3 +330,7 @@ ASALocalRun/
 .mfractor/
 
 *.DS_Store
+
+#Python Virtual Environment
+.venv/
+venv/

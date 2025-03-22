@@ -1,9 +1,9 @@
 {
     "tests": [
       {
-        "name": "The program runs successfully",
+        "name": "Program runs successfully",
         "setup": "pip install -r requirements.txt",
-        "run": "pytest test_app.py::TestApp::test_gpio_input_high",
+        "run": "pytest ./tests/program_runs_successfully.py::test_program_runs_successfully -p no:warnings",
         "input": "",
         "output": "",
         "comparison": "exact",
