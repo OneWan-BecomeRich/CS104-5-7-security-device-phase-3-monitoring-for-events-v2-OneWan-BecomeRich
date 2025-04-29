@@ -16,6 +16,8 @@ from central_setup.central_setup import (
     run_single_test,  # this function is called by the test files that import it from this file: common_setup.py
 )
 
+program_name = 'app.py'
+
 def run_test(test_name, test_description, error_message):
     run_single_test(test_name, test_description, error_message, pre_test_setup)
 
