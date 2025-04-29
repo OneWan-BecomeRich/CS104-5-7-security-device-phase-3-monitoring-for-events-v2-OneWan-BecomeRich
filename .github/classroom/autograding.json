@@ -3,7 +3,7 @@
       {
         "name": "Program runs successfully",
         "setup": "pip install -r requirements.txt",
-        "run": "pytest ./tests/program_runs_successfully.py::test_program_runs_successfully -p no:warnings",
+        "run": "pytest ./tests/test_app.py::test_all -p no:warnings",
         "input": "",
         "output": "",
         "comparison": "exact",
