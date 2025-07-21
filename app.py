@@ -25,6 +25,5 @@ while True:
     
     # For testing purposes, break after detecting button press once
     # Remove this condition for continuous monitoring on real hardware
-    if button_pressed:
-        break
+    
         
